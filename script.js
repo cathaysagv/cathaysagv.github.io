@@ -51,33 +51,6 @@ if (copyEmailPill) {
 }
 
 /* ==========================================================================
-   3. MODAL ARQUITECTURA ODIN RECIPES
-   ========================================================================== */
-const recipesModal = document.getElementById('recipes-modal');
-const openRecipesBtn = document.getElementById('open-recipes-modal');
-const closeRecipesBtn = document.getElementById('close-recipes-modal');
-
-if (openRecipesBtn && recipesModal) {
-    openRecipesBtn.addEventListener('click', () => {
-        recipesModal.classList.add('active');
-    });
-}
-
-if (closeRecipesBtn && recipesModal) {
-    closeRecipesBtn.addEventListener('click', () => {
-        recipesModal.classList.remove('active');
-    });
-}
-
-if (recipesModal) {
-    recipesModal.addEventListener('click', (e) => {
-        if (e.target === recipesModal) {
-            recipesModal.classList.remove('active');
-        }
-    });
-}
-
-/* ==========================================================================
    4. FONDO DE CONSTELACIONES (Canvas 2D)
    ========================================================================== */
 const canvas = document.getElementById('constellation-canvas');

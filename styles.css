@@ -806,27 +806,6 @@ footer {
     pointer-events: auto;
 }
 
-.modal-card {
-    background: #0d111a;
-    border: 1px solid var(--border-glow);
-    border-radius: 18px;
-    padding: 26px;
-    max-width: 520px;
-    width: 100%;
-}
-
-.modal-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 16px;
-}
-
-.modal-title {
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-}
-
 .lightbox-content {
     position: relative;
     width: 100%;
