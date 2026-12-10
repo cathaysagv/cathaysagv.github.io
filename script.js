@@ -152,3 +152,37 @@ if (canvas) {
     initParticles();
     animate();
 }
+
+/* ==========================================================================
+   5. LIGHTBOX DE CAPTURAS
+   ========================================================================== */
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeLightboxBtn = document.getElementById('close-lightbox');
+const shotLinks = document.querySelectorAll('.project-shots a');
+
+function closeLightbox() {
+    lightbox.classList.remove('active');
+}
+
+if (lightbox && lightboxImg) {
+    shotLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const img = link.querySelector('img');
+            lightboxImg.src = link.href;
+            lightboxImg.alt = img ? img.alt : '';
+            lightbox.classList.add('active');
+        });
+    });
+
+    closeLightboxBtn.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+    });
+}
